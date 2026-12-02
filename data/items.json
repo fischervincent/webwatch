@@ -6,7 +6,7 @@
     "selector": ".product__inventory",
     "extract": "text",
     "last_value": "Out of stock",
-    "last_checked": "2026-12-01T06:18:37.732Z",
+    "last_checked": "2026-12-02T03:01:09.145Z",
     "created_at": "2026-06-01T11:26:23.838Z",
     "enabled": true
   }
